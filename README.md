@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/srm-chennai-resume-template?ref=github)
 
-![SRM Chennai Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c3-11f8-723d-9630-2873271bafbf/1796793889009.webp)
+![SRM Chennai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c3-11f8-723d-9630-2873271bafbf/1796793889009.webp)
 
 [Download the sample PDF](srm-chennai-resume-template.pdf)
 
